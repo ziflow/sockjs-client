@@ -1,3 +1,8 @@
+1.7.0
+==
+Fixes
+ * Remove `eventsource` dependency for security reasons. The EventSource transport is now available only where the environment provides a native `EventSource`
+
 1.6.2
 ==
 Fixes
